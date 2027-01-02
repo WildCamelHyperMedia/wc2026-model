@@ -1,7 +1,7 @@
 {
  "meta": {
   "n_sims": 50000,
-  "generated_at": "2027-01-01 19:31 UTC",
+  "generated_at": "2027-01-02 01:06 UTC",
   "overround_pct": 23.7,
   "freshness": {
    "elo_as_of": "2027-01-01 19:30 UTC",
